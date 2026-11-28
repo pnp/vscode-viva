@@ -16658,6 +16658,30 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-spfx-copilot-components-guided-list-form",
+      "title": "Guided List Form",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/guided-list-form",
+      "description": "A one-question-per-screen form that adds an item to any SharePoint custom list, as a page web part or inline in Microsoft 365 Copilot chat, without sending answers back to the model.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/guided-list-form/assets/guided-list-form-picker.png",
+      "authors": [
+        {
+          "name": "Anand Vijayaragavan",
+          "pictureUrl": "https://github.com/anandragav.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Microsoft Copilot"
+      ],
+      "createDate": "2026-11-24",
+      "updateDate": "2026-11-24",
+      "version": "1.24.0",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-spfx-copilot-apps-holiday-planner",
       "title": "Holiday Planner - Working Days, Long Weekends, and Regional Holidays in Copilot Chat",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/holiday-planner",
@@ -16734,7 +16758,7 @@
       "title": "M365 Service Health - Live Microsoft 365 Service Health in Copilot Chat",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/m365-service-health",
       "description": "An SPFx Copilot Component that displays live Microsoft 365 service health in Copilot chat, with interactive inline and full-screen views powered by Microsoft Graph.",
-      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/m365-service-health/assets/main%20page.png",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/m365-service-health/assets/full%20page%20view.png",
       "authors": [
         {
           "name": "Harminder Singh",
@@ -16746,8 +16770,33 @@
         "Microsoft Copilot"
       ],
       "createDate": "2026-07-31",
-      "updateDate": "2026-07-31",
-      "version": "1.24.0-beta.2",
+      "updateDate": "2026-11-14",
+      "version": "1.24.1",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-sp-dev-spfx-copilot-apps-ms-employee-hub",
+      "title": "Microsoft Employee Hub",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/ms-employee-hub",
+      "description": "Four employee workspaces and 30 intent-specific Copilot components over synthetic workplace, HR, IT and business records.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/ms-employee-hub/review/evidence/workspace-contact.png",
+      "authors": [
+        {
+          "name": "Vesa Juvonen",
+          "pictureUrl": "https://github.com/VesaJuvonen.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Copilot",
+        "Teams"
+      ],
+      "createDate": "2026-11-28",
+      "updateDate": "2026-11-28",
+      "version": "1.24.2",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
@@ -16830,7 +16879,7 @@
       "title": "My Sites & Groups Info - Explore SharePoint Sites and Microsoft 365 Groups in Copilot Chat",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/my-sites-groups-info",
       "description": "An SPFx Copilot Component that helps users discover and manage followed and accessible SharePoint sites and Microsoft 365 Groups directly in Copilot chat.",
-      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/my-sites-groups-info/assets/MainPage.png",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/my-sites-groups-info/assets/FullScreenView.png",
       "authors": [
         {
           "name": "Harminder Singh",
@@ -16842,8 +16891,8 @@
         "Microsoft Copilot"
       ],
       "createDate": "2026-08-25",
-      "updateDate": "2026-08-25",
-      "version": "1.24.0-beta.2",
+      "updateDate": "2026-11-14",
+      "version": "1.24.1",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
@@ -16989,6 +17038,30 @@
       "createDate": "2026-08-02",
       "updateDate": "2026-08-02",
       "version": "1.24.0-beta.2",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-spfx-copilot-components-sharepoint-content-lens",
+      "title": "Content Lens",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/sharepoint-content-lens",
+      "description": "A sample publishing assistant for SharePoint in Microsoft 365 Copilot: compare two pages side by side, check a page for harmful wording and against writing guidelines, or review the wording of comments. The sample shows how a Copilot UX component renders a live SharePoint page and marks the findings on it; accessibility, layout and freshness checks run without AI. It changes nothing in SharePoint and has a built-in fictional example.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/sharepoint-content-lens/assets/compare-insights.jpg",
+      "authors": [
+        {
+          "name": "Nello D'Andrea",
+          "pictureUrl": "https://github.com/ferrarirosso.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Microsoft Copilot"
+      ],
+      "createDate": "2026-11-15",
+      "updateDate": "2026-11-15",
+      "version": "1.24.1",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
@@ -17352,7 +17425,7 @@
         "Teams"
       ],
       "createDate": "2026-09-26",
-      "updateDate": "2026-10-28",
+      "updateDate": "2026-11-23",
       "version": "1.24.0",
       "componentType": "copilotComponent",
       "extensionType": null,
