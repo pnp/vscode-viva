@@ -65,7 +65,7 @@
         "webpack-dev-server": "5.2.7"
       },
       "engines": {
-        "vscode": "^1.144.0"
+        "vscode": "^1.146.0"
       }
     },
     "node_modules/@actions/core": {
