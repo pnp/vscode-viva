@@ -6751,6 +6751,29 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-sp-dev-spfx-web-parts-react-availability-calendar",
+      "title": "Team Availability Calendar",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-availability-calendar",
+      "description": "Shows team vacations and absences from a SharePoint list on a month calendar, with multi-day bars, lane stacking for overlaps, an 'Out this week' strip and a per-person details panel. No Microsoft Graph permissions required.",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-availability-calendar/assets/screenshot.png",
+      "authors": [
+        {
+          "name": "Alexandr Abdulca",
+          "pictureUrl": "https://github.com/Niacrisss.png"
+        }
+      ],
+      "tags": [
+        "SharePoint"
+      ],
+      "createDate": "2026-09-07",
+      "updateDate": "2026-09-20",
+      "version": "1.23.2",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-web-parts-react-avatar",
       "title": "SPFx Avatar Web Part",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-avatar",
@@ -9294,6 +9317,30 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-sp-dev-spfx-web-parts-react-events-layouts",
+      "title": "Events Layouts",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-events-layouts",
+      "description": "Show upcoming events from SharePoint Events lists and Microsoft 365 group calendars in six responsive, theme-aware layouts with right-to-left support.",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-events-layouts/assets/agenda.png",
+      "authors": [
+        {
+          "name": "Zeyad Elmaghraby",
+          "pictureUrl": "https://github.com/zeyadelmaghraby.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Microsoft Teams"
+      ],
+      "createDate": "2026-09-27",
+      "updateDate": "2026-09-27",
+      "version": "1.23.2",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-web-parts-react-extension-manager",
       "title": "Tenant wide extension manager web part",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-extension-manager",
@@ -11729,7 +11776,7 @@
       "title": "Modern Charts",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-modern-charts",
       "description": "This web part uses the Chart.js library to visualize SharePoint list data.",
-      "image": "https://raw.githubusercontent.com/jcoleman-pcprofessional/Modern-Charts/master/assets/modern-chart2.png",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-modern-charts/assets/modern-chart2.png",
       "authors": [
         {
           "name": "Jeremy Coleman",
@@ -11738,14 +11785,22 @@
         {
           "name": "Peter Paul Kirschner",
           "pictureUrl": "https://github.com/petkir.png"
+        },
+        {
+          "name": "Abderahman Moujahid",
+          "pictureUrl": "https://github.com/Abderahman88.png"
+        },
+        {
+          "name": "Aimery Thomas",
+          "pictureUrl": "https://github.com/a1mery.png"
         }
       ],
       "tags": [
         "SharePoint"
       ],
-      "createDate": "2020-07-30",
-      "updateDate": "2021-10-19",
-      "version": "1.10.0",
+      "createDate": "2017-02-11",
+      "updateDate": "2026-11-29",
+      "version": "1.24.1",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -16781,7 +16836,7 @@
       "name": "pnp-sp-dev-spfx-copilot-apps-ms-employee-hub",
       "title": "Microsoft Employee Hub",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/ms-employee-hub",
-      "description": "Four employee workspaces and 30 intent-specific Copilot components over synthetic workplace, HR, IT and business records.",
+      "description": "Request time off, book a room and understand sales through intent-led Copilot experiences and shared employee workspaces.",
       "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/ms-employee-hub/review/evidence/workspace-contact.png",
       "authors": [
         {
@@ -16795,7 +16850,7 @@
         "Teams"
       ],
       "createDate": "2026-11-28",
-      "updateDate": "2026-11-28",
+      "updateDate": "2026-11-30",
       "version": "1.24.2",
       "componentType": "copilotComponent",
       "extensionType": null,
