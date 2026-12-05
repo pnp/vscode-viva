@@ -8047,6 +8047,29 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-sp-dev-spfx-web-parts-react-content-calendar",
+      "title": "React Content Calendar",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-content-calendar",
+      "description": "Plan and track SharePoint Site Pages in month, week, and list views with publishing status, scheduled publication details, and local placeholders.",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-content-calendar/assets/screenshot1.png",
+      "authors": [
+        {
+          "name": "Sandeep P S",
+          "pictureUrl": "https://github.com/Sandeep-FED.png"
+        }
+      ],
+      "tags": [
+        "SharePoint"
+      ],
+      "createDate": "2026-10-19",
+      "updateDate": "2026-10-19",
+      "version": "1.23.0",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-web-parts-react-content-query-online",
       "title": "Content Query Web Part (SharePoint Online)",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-content-query-online",
