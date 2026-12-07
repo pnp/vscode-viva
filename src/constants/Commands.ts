@@ -6,6 +6,7 @@ export const Commands = {
   login: `${EXTENSION_NAME}.login`,
   logout: `${EXTENSION_NAME}.logout`,
   registerEntraAppRegistration: `${EXTENSION_NAME}.registerEntraAppRegistration`,
+  switchAppRegistration: `${EXTENSION_NAME}.switchAppRegistration`,
 
   // Dependencies
   checkDependencies: `${EXTENSION_NAME}.checkDependencies`,
@@ -96,6 +97,16 @@ export const Commands = {
   copyAppCatalogApp: `${EXTENSION_NAME}.copyAppCatalogApp`,
   moveAppCatalogApp: `${EXTENSION_NAME}.moveAppCatalogApp`,
   showMoreActions: `${EXTENSION_NAME}.showMoreActions`,
+
+  // Bulk app catalog actions
+  bulkDeployAppCatalogApps: `${EXTENSION_NAME}.bulkDeployAppCatalogApps`,
+  bulkRetractAppCatalogApps: `${EXTENSION_NAME}.bulkRetractAppCatalogApps`,
+  bulkRemoveAppCatalogApps: `${EXTENSION_NAME}.bulkRemoveAppCatalogApps`,
+  bulkEnableAppCatalogApps: `${EXTENSION_NAME}.bulkEnableAppCatalogApps`,
+  bulkDisableAppCatalogApps: `${EXTENSION_NAME}.bulkDisableAppCatalogApps`,
+  bulkInstallAppCatalogApps: `${EXTENSION_NAME}.bulkInstallAppCatalogApps`,
+  bulkUninstallAppCatalogApps: `${EXTENSION_NAME}.bulkUninstallAppCatalogApps`,
+  bulkUpgradeAppCatalogApps: `${EXTENSION_NAME}.bulkUpgradeAppCatalogApps`,
 
   // App Catalog actions
   addTenantAppCatalog: `${EXTENSION_NAME}.addTenantAppCatalog`,

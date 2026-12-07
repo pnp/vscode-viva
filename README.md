@@ -138,7 +138,7 @@ or automatically by creating the app registration for you with a single click.
 
 ![entra app reg form](./docs/assets/images-vscode/sign-in-entra-app-reg-form.png)
 
-Once you sign in you may provide a friendly name for your app registration and SPFx Toolkit will store that in extension settings. That way when you will sign in again you may just pick from saved existing app registrations to easily resign-in between multiple tenants. 
+Once you sign in you may provide a friendly name for your app registration and SPFx Toolkit will store that in extension settings. That way when you will sign in again you may just pick from saved existing app registrations to easily resign-in between multiple tenants. While signed in, you may also use the `Switch app registration` action in the account panel to sign out and sign in using another saved app registration in one step. 
 
 Thanks to that the extension will retrieve helpful URLs from your tenant like link to: 
 
@@ -165,6 +165,8 @@ You can expand each app catalog to reveal the list of apps contained within. Sel
 - **Move**: Moves the solution to a different app catalog.
 
 ![tenant details](./docs/assets/images-vscode/app-catalog-list.png)
+
+> The extension also provides **bulk operation capabilities** that allow you to perform actions on multiple apps simultaneously. Bulk operations include Deploy, Retract, Remove, Enable, Disable, Install, Uninstall, and Upgrade. Each operation intelligently filters apps based on their current state (e.g., Bulk Deploy only processes non-deployed apps). This significantly boosts productivity when managing multiple SPFx apps in your app catalogs. [Learn more about bulk operations](https://pnp.github.io/vscode-viva/features/management-capabilities#bulk-app-operations)
 
 Additionally, on the tenant app catalog level, SPFx Toolkit presents all tenant-wide extensions that are available on your tenant with additional management capabilities:
 
