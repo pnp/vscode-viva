@@ -3,7 +3,8 @@ name: Update samples data
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 12 * * 6'
+    - cron: '0 10 * * 6'
+      timezone: "Europe/Amsterdam"
 
 jobs:
   update:
