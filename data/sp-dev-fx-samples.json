@@ -5746,8 +5746,8 @@
         "SharePoint"
       ],
       "createDate": "2020-06-05",
-      "updateDate": "2025-12-30",
-      "version": "1.22.1",
+      "updateDate": "2026-10-28",
+      "version": "1.24.0",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -8274,6 +8274,29 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-sp-dev-spfx-web-parts-react-copilot-oversharing-readiness",
+      "title": "Copilot Oversharing Readiness",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-copilot-oversharing-readiness",
+      "description": "Read-only SharePoint web part that reviews site sharing risk before a Microsoft 365 Copilot rollout, with a configurable sample score, owner attestation, and CSV export.",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-copilot-oversharing-readiness/assets/screenshot.png",
+      "authors": [
+        {
+          "name": "Muhamad Fahrurrozi",
+          "pictureUrl": "https://github.com/afahru.png"
+        }
+      ],
+      "tags": [
+        "SharePoint"
+      ],
+      "createDate": "2026-11-05",
+      "updateDate": "2026-11-05",
+      "version": "1.24.1",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-web-parts-react-copilot-prompt-gallery",
       "title": "PnP Copilot Prompt Gallery",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-copilot-prompt-gallery",
@@ -8312,8 +8335,8 @@
         "SharePoint"
       ],
       "createDate": "2025-01-01",
-      "updateDate": "2025-01-01",
-      "version": "1.21.1",
+      "updateDate": "2026-10-28",
+      "version": "1.24.0",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -8707,8 +8730,8 @@
         "SharePoint"
       ],
       "createDate": "2026-08-26",
-      "updateDate": "2026-08-26",
-      "version": "1.20.0",
+      "updateDate": "2026-11-22",
+      "version": "1.21.1",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -9506,8 +9529,8 @@
         "SharePoint"
       ],
       "createDate": "2021-03-03",
-      "updateDate": "2021-03-03",
-      "version": "1.11.0",
+      "updateDate": "2026-11-12",
+      "version": "1.23.0",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -11087,6 +11110,33 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-sp-dev-spfx-web-parts-react-library-quick-links",
+      "title": "Library Quick Links Web Part",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-library-quick-links",
+      "description": "Display SharePoint document libraries as tiles or a list with configurable sorting, library visibility, optional metadata, and a search and filter header. Uses the current SharePoint theme.",
+      "image": null,
+      "authors": [
+        {
+          "name": "Nanddeep Nachan",
+          "pictureUrl": "https://github.com/nanddeepn.png"
+        },
+        {
+          "name": "Smita Nachan",
+          "pictureUrl": "https://github.com/smitanachan.png"
+        }
+      ],
+      "tags": [
+        "SharePoint"
+      ],
+      "createDate": "2026-11-03",
+      "updateDate": "2026-11-03",
+      "version": "1.24.0-rc.0",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-web-parts-react-list-dashboard",
       "title": "List Dashboard",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-list-dashboard",
@@ -12234,8 +12284,8 @@
         "SharePoint"
       ],
       "createDate": "2020-08-30",
-      "updateDate": "2020-08-30",
-      "version": "1.11.0",
+      "updateDate": "2026-11-19",
+      "version": "1.24.1",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -12618,6 +12668,29 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-sp-dev-spfx-web-parts-react-org-chart",
+      "title": "Org Chart",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-org-chart",
+      "description": "An interactive org chart web part - drill through the reporting line, start from anyone, expand reports inline, full-screen explorer, and optional live Teams presence. No admin consent by default.",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-org-chart/assets/screenshot.png",
+      "authors": [
+        {
+          "name": "Vijay Kumar G",
+          "pictureUrl": "https://github.com/gvijaikumar9.png"
+        }
+      ],
+      "tags": [
+        "SharePoint"
+      ],
+      "createDate": "2026-10-31",
+      "updateDate": "2026-10-31",
+      "version": "1.21.1",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-web-parts-react-organisationchart",
       "title": "Organisation Chart Web Part",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-organisationchart",
@@ -12664,8 +12737,8 @@
         "SharePoint"
       ],
       "createDate": "2021-05-03",
-      "updateDate": "2025-12-30",
-      "version": "1.22.1",
+      "updateDate": "2026-10-28",
+      "version": "1.24.0",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -14198,7 +14271,7 @@
       ],
       "createDate": "2025-09-07",
       "updateDate": "2025-11-20",
-      "version": "1.23.0",
+      "version": "1.24.1",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -14497,7 +14570,7 @@
       ],
       "createDate": "2026-04-13",
       "updateDate": "2026-04-13",
-      "version": "1.22.2",
+      "version": "1.24.1",
       "componentType": "webpart",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-webparts",
@@ -15859,6 +15932,52 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-sp-dev-spfx-web-parts-react-user-provisioning-center",
+      "title": "User Provisioning Center",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-user-provisioning-center",
+      "description": "User Provisioning Center runs employee onboarding, transfers and offboarding from inside Microsoft 365, with no Azure Functions and no custom backend. Every operation is a delegated Microsoft Graph call made from the browser under the signed-in operator's own permissions. Job state, tasks, templates and the audit trail are stored in SharePoint lists (UPC_*) that the solution creates for you. When Graph cannot do something from a client context (for example disabling a hybrid-synced on-premises account), the job creates a service-desk task instead of failing silently.",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-user-provisioning-center/assets/BulkImport.png",
+      "authors": [
+        {
+          "name": "Nicolas Kheirallah",
+          "pictureUrl": "https://github.com/NicolasKheirallah.png"
+        }
+      ],
+      "tags": [
+        "SharePoint"
+      ],
+      "createDate": "2026-11-18",
+      "updateDate": "2026-11-18",
+      "version": "1.24.1",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-sp-dev-spfx-web-parts-react-verified-page-banner",
+      "title": "Verified Page Banner",
+      "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-verified-page-banner",
+      "description": "Displays a live verification banner on SharePoint pages with one-click owner confirmation, a review period, open review requests, and visitor out-of-date flagging backed by a SharePoint list.",
+      "image": "https://github.com/pnp/sp-dev-fx-webparts/raw/main/samples/react-verified-page-banner/assets/verified-page-banner-current.png",
+      "authors": [
+        {
+          "name": "Anand Vijayaragavan",
+          "pictureUrl": "https://github.com/anandragav.png"
+        }
+      ],
+      "tags": [
+        "SharePoint"
+      ],
+      "createDate": "2026-10-25",
+      "updateDate": "2026-10-25",
+      "version": "1.23.2",
+      "componentType": "webpart",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-webparts",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-web-parts-react-versiondisplay",
       "title": "Displaying the version number in a web part",
       "url": "https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-versiondisplay",
@@ -17074,6 +17193,30 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-spfx-copilot-components-policy-conflict-board",
+      "title": "Policy Conflict Board",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/policy-conflict-board",
+      "description": "Review contradictions between policies, SOPs, and handbooks side by side in Copilot, record which document is correct, and create fix tasks for document owners.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/policy-conflict-board/assets/preview.png",
+      "authors": [
+        {
+          "name": "Abhinav Yadav",
+          "pictureUrl": "https://github.com/Yadui.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Microsoft Copilot"
+      ],
+      "createDate": "2026-12-01",
+      "updateDate": "2026-12-09",
+      "version": "1.24.1",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-spfx-copilot-apps-portfolio-carryover-review",
       "title": "Portfolio Carryover Review",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/portfolio-carryover-review",
@@ -17212,6 +17355,30 @@
       "createDate": "2026-07-15",
       "updateDate": "2026-07-15",
       "version": "1.24.0-beta.2",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-spfx-copilot-components-spfx-permission-audit",
+      "title": "SPFx Permission Audit — Read-Only API Grant Audit Copilot",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/spfx-permission-audit",
+      "description": "A Microsoft 365 Copilot UX component (SPFx 1.24 Copilot Component) that audits the delegated API permission grants used by SPFx applications: risk-classified permission usage, unrequested and pending grants, per-application details, and an inline audit summary — all read-only and deterministic.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/spfx-permission-audit/assets/preview.png",
+      "authors": [
+        {
+          "name": "João Mendes",
+          "pictureUrl": "https://github.com/joaojmendes.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Microsoft Copilot"
+      ],
+      "createDate": "2026-12-08",
+      "updateDate": "2026-12-10",
+      "version": "1.24.2",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
