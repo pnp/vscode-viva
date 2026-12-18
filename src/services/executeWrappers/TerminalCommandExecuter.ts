@@ -1,4 +1,4 @@
-import { commands, ThemeIcon, workspace, window, Terminal, Disposable } from 'vscode';
+import { commands, env, ThemeIcon, workspace, window, Terminal, Disposable } from 'vscode';
 import { Commands, NodeVersionManagers } from '../../constants';
 import { Subscription } from '../../models';
 import { Extension } from '../dataType/Extension';
@@ -276,8 +276,8 @@ export class TerminalCommandExecuter {
     const answer = await TerminalCommandExecuter.environmentTypePrompt();
 
     if (answer) {
-      const cmdChainOperator = TerminalCommandExecuter.getCommandChainOperator();
-      commands.executeCommand(Commands.executeTerminalCommand, `gulp bundle${answer === 'local' ? '' : ' --ship'}${cmdChainOperator} gulp package-solution${answer === 'local' ? '' : ' --ship'}`);
+      const shipFlag = answer === 'local' ? '' : ' --ship';
+      commands.executeCommand(Commands.executeTerminalCommand, TerminalCommandExecuter.chainCommands(`gulp bundle${shipFlag}`, `gulp package-solution${shipFlag}`));
     }
   }
 
@@ -289,8 +289,8 @@ export class TerminalCommandExecuter {
     const answer = await TerminalCommandExecuter.environmentTypePrompt();
 
     if (answer) {
-      const cmdChainOperator = TerminalCommandExecuter.getCommandChainOperator();
-      commands.executeCommand(Commands.executeTerminalCommand, `heft build${answer === 'local' ? '' : ' --production'}${cmdChainOperator} heft package-solution${answer === 'local' ? '' : ' --production'}`);
+      const productionFlag = answer === 'local' ? '' : ' --production';
+      commands.executeCommand(Commands.executeTerminalCommand, TerminalCommandExecuter.chainCommands(`heft build${productionFlag}`, `heft package-solution${productionFlag}`));
     }
   }
 
@@ -628,13 +628,17 @@ export class TerminalCommandExecuter {
     }
   }
 
-  private static getCommandChainOperator(): string {
-    return TerminalCommandExecuter.isPowerShell() ? ';' : ' &&';
-  }
-
+  /**
+   * Checks whether the terminals run PowerShell.
+   * Uses the configured terminal profile and, when no profile is configured,
+   * the default shell detected by VS Code (PowerShell on a default Windows setup).
+   * @returns True if the shell is Windows PowerShell or PowerShell (pwsh).
+   */
   private static isPowerShell(): boolean {
-    const shell = TerminalCommandExecuter.shell || '';
+    const shell = TerminalCommandExecuter.shell || {};
+    const configuredShell = [shell.path, shell.source].filter(Boolean).join(' ');
+    const shellToCheck = configuredShell || env.shell || '';
 
-    return !!(shell.path?.includes('PowerShell') || shell.path?.includes('pwsh') || shell.source?.includes('PowerShell') || shell.source?.includes('pwsh'));
+    return /powershell|pwsh/i.test(shellToCheck);
   }
 }
