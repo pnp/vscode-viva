@@ -242,6 +242,7 @@ suite('Task commands', () => {
     });
 
     test('should execute "gulp bundle && gulp package-solution" when publishing project for local environment', async () => {
+        sinon.stub(TerminalCommandExecuter as any, 'isPowerShell').returns(false);
         sinon.stub(vscode.window, 'showQuickPick').resolves('local' as any);
         await TerminalCommandExecuter['gulpPublishProject']();
 
@@ -252,6 +253,7 @@ suite('Task commands', () => {
     });
 
     test('should execute "gulp bundle --ship && gulp package-solution --ship" when publishing project for production', async () => {
+        sinon.stub(TerminalCommandExecuter as any, 'isPowerShell').returns(false);
         sinon.stub(vscode.window, 'showQuickPick').resolves('production' as any);
         await TerminalCommandExecuter['gulpPublishProject']();
 
@@ -261,7 +263,19 @@ suite('Task commands', () => {
         ));
     });
 
-    test('should execute "heft build; heft package-solution" when heft publishing project for local environment', async () => {
+    test('should execute "gulp bundle; if ($?) { gulp package-solution }" when publishing project in PowerShell', async () => {
+        sinon.stub(TerminalCommandExecuter as any, 'isPowerShell').returns(true);
+        sinon.stub(vscode.window, 'showQuickPick').resolves('local' as any);
+        await TerminalCommandExecuter['gulpPublishProject']();
+
+        assert(executeCommandStub.calledWithExactly(
+            'spfx-toolkit.executeTerminalCommand',
+            'gulp bundle; if ($?) { gulp package-solution }'
+        ));
+    });
+
+    test('should execute "heft build && heft package-solution" when heft publishing project for local environment', async () => {
+        sinon.stub(TerminalCommandExecuter as any, 'isPowerShell').returns(false);
         sinon.stub(vscode.window, 'showQuickPick').resolves('local' as any);
         await TerminalCommandExecuter['heftPublishProject']();
 
@@ -271,13 +285,25 @@ suite('Task commands', () => {
         ));
     });
 
-    test('should execute "heft build --production; heft package-solution --production" when heft publishing project for production', async () => {
+    test('should execute "heft build --production && heft package-solution --production" when heft publishing project for production', async () => {
+        sinon.stub(TerminalCommandExecuter as any, 'isPowerShell').returns(false);
         sinon.stub(vscode.window, 'showQuickPick').resolves('production' as any);
         await TerminalCommandExecuter['heftPublishProject']();
 
         assert(executeCommandStub.calledWithExactly(
             'spfx-toolkit.executeTerminalCommand',
             'heft build --production && heft package-solution --production'
+        ));
+    });
+
+    test('should execute "heft build --production; if ($?) { heft package-solution --production }" when heft publishing project in PowerShell', async () => {
+        sinon.stub(TerminalCommandExecuter as any, 'isPowerShell').returns(true);
+        sinon.stub(vscode.window, 'showQuickPick').resolves('production' as any);
+        await TerminalCommandExecuter['heftPublishProject']();
+
+        assert(executeCommandStub.calledWithExactly(
+            'spfx-toolkit.executeTerminalCommand',
+            'heft build --production; if ($?) { heft package-solution --production }'
         ));
     });
 
