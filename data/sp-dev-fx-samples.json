@@ -746,7 +746,7 @@
       "sampleType": "samples"
     },
     {
-      "name": "pnp-sp-fx-aces-internship",
+      "name": "pnp-sp-fx-aces-library-loans",
       "title": "Library Loans ACE",
       "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ImageCard-LibraryLoans",
       "description": "This sample shows how to build an ACE with a card view and quick view to check pending library loans and their due dates.",
@@ -894,7 +894,7 @@
       "title": "Promote Pages ACE",
       "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ImageCard-PromotePages",
       "description": "This Adaptive Card Extension shows the most recent pages on selected SharePoint sites and allows you to promote a page as a news post.",
-      "image": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-PropotePage/assets/card-preview.png",
+      "image": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-PromotePages/assets/card-preview.png",
       "authors": [
         {
           "name": "Aimery Thomas",
@@ -972,9 +972,9 @@
     {
       "name": "pnp-sp-fx-aces-sales-orders",
       "title": "Adaptive Card Extension Sales Order Example",
-      "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ImageCard-Sales-Orders",
+      "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ImageCard-sales-orders",
       "description": "This Adaptive Card Extension allows user  list and Search Data (Sales Orders) using Microsoft Graph Connector.",
-      "image": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-Sales-Orders/assets/SalesOrders.png",
+      "image": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-sales-orders/assets/SalesOrders.png",
       "authors": [
         {
           "name": "João Mendes",
@@ -1022,7 +1022,7 @@
       "title": "Today's Lunch Adaptive Card Extension",
       "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ImageCard-TodaysLunch",
       "description": "Adaptive Card Extension that shows today's lunch.",
-      "image": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImaceCard-TodaysLunch/assets/preview.gif",
+      "image": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/ImageCard-TodaysLunch/assets/preview.gif",
       "authors": [
         {
           "name": "Luis Manez",
@@ -1106,7 +1106,7 @@
         "Viva"
       ],
       "createDate": "2024-02-03",
-      "updateDate": "2024-01-21",
+      "updateDate": "2026-09-01",
       "version": "1.23.0",
       "componentType": "adaptiveCardExtension",
       "extensionType": null,
@@ -1256,6 +1256,30 @@
       "createDate": "2023-02-18",
       "updateDate": "2023-02-18",
       "version": "1.23.0",
+      "componentType": "adaptiveCardExtension",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-aces",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-sp-fx-aces-primarytextcard-copilot-prompt-tips",
+      "title": "Copilot Prompt Tips",
+      "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/PrimaryTextCard-Copilot-Prompt-Tips",
+      "description": "Viva Connections card that shows one Copilot prompt tip a day from a SharePoint list, with a quick view to read the full prompt, see why it works, browse the other tips and open Copilot.",
+      "image": "https://github.com/pnp/sp-dev-fx-aces/raw/main/samples/PrimaryTextCard-Copilot-Prompt-Tips/assets/preview.png",
+      "authors": [
+        {
+          "name": "Elliot Margot",
+          "pictureUrl": "https://github.com/OwnOptic.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Viva"
+      ],
+      "createDate": "2026-12-18",
+      "updateDate": "2026-12-18",
+      "version": "1.23.2",
       "componentType": "adaptiveCardExtension",
       "extensionType": null,
       "sampleGallery": "sp-dev-fx-aces",
@@ -1628,6 +1652,30 @@
       ],
       "createDate": "2022-02-07",
       "updateDate": "2022-02-07",
+      "version": "1.23.0",
+      "componentType": "adaptiveCardExtension",
+      "extensionType": null,
+      "sampleGallery": "sp-dev-fx-aces",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-sp-fx-aces-primarytextcard-newsfeed",
+      "title": "News Adaptive Card Extension",
+      "url": "https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/PrimaryTextCard-NewsFeed",
+      "description": "Shows a count of SharePoint news articles in the last 30 days and a quick view of those articles.",
+      "image": "https://raw.githubusercontent.com/pnp/sp-dev-fx-aces/main/samples/PrimaryTextCard-NewsFeed/assets/Screenshot-2022-04-27-095421.png",
+      "authors": [
+        {
+          "name": "Nick Brown",
+          "pictureUrl": "https://github.com/techienickb.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Viva"
+      ],
+      "createDate": "2022-04-26",
+      "updateDate": "2026-08-11",
       "version": "1.23.0",
       "componentType": "adaptiveCardExtension",
       "extensionType": null,
@@ -16519,6 +16567,30 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-spfx-copilot-apps-agent-instructions-review",
+      "title": "Agent Instructions Review",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/agent-instructions-review",
+      "description": "Checks the instructions of a declarative agent or a Copilot Studio agent against the Microsoft Learn guidance and shows a checklist card with a link to the guidance behind each check.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/agent-instructions-review/assets/preview.png",
+      "authors": [
+        {
+          "name": "Elliot Margot",
+          "pictureUrl": "https://github.com/OwnOptic.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Microsoft Copilot"
+      ],
+      "createDate": "2026-12-17",
+      "updateDate": "2026-12-17",
+      "version": "1.24.0-beta.2",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-spfx-copilot-components-agents-explorer",
       "title": "Agents Explorer - Discover Copilot Agents in Copilot Chat",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/agents-explorer",
@@ -16570,7 +16642,7 @@
       "name": "pnp-spfx-copilot-components-cafeteria",
       "title": "Cafeteria - Browse Cafeterias and Menus in Copilot",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/cafeteria",
-      "description": "Browse cafeteria hours, menus, and dish options from Microsoft Copilot.",
+      "description": "Discover cafeterias, menus, dish recommendations, dietary details, specials, and ratings in Microsoft Copilot.",
       "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/cafeteria/assets/Screenshot-fullscreen-main.png",
       "authors": [
         {
@@ -16583,8 +16655,8 @@
         "Microsoft Copilot"
       ],
       "createDate": "2026-10-19",
-      "updateDate": "2026-10-22",
-      "version": "1.24.0-beta.5",
+      "updateDate": "2026-12-13",
+      "version": "1.24.2",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
@@ -17000,6 +17072,30 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-spfx-copilot-components-mslearn-module-copilot-ux-components",
+      "title": "Microsoft Learn module: Build Copilot UX components with the SharePoint Framework",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/mslearn-module-copilot-ux-components",
+      "description": "Completed code and checkpoints for the Microsoft Learn module. The Zava IT Concierge agent has a request form, an approval queue, and a dashboard in Microsoft 365 Copilot.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/mslearn-module-copilot-ux-components/assets/preview.png",
+      "authors": [
+        {
+          "name": "Andrew Connell",
+          "pictureUrl": "https://github.com/andrewconnell.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Copilot"
+      ],
+      "createDate": "2026-12-13",
+      "updateDate": "2026-12-16",
+      "version": "1.24.2",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-spfx-copilot-components-multilingual-story-card",
       "title": "CosmoPolite - multilingual story card",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/multilingual-story-card",
@@ -17120,6 +17216,30 @@
       "sampleType": "samples"
     },
     {
+      "name": "pnp-spfx-copilot-components-parking-ev-booking",
+      "title": "ParkWise - Parking & EV Charger Booking",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/parking-ev-booking",
+      "description": "SPFx Copilot Components that show live-looking parking and EV charger availability, guide a bay booking through review, explicit confirmation and a receipt, and let employees release bookings, all inside the Microsoft Copilot canvas.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/parking-ev-booking/assets/screenshot-inline.png",
+      "authors": [
+        {
+          "name": "Anoop Tatti",
+          "pictureUrl": "https://github.com/anoopt.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Copilot"
+      ],
+      "createDate": "2026-12-14",
+      "updateDate": "2026-12-17",
+      "version": "1.24.2",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
       "name": "pnp-sp-dev-spfx-copilot-apps-people-directory",
       "title": "People Directory - Find Microsoft 365 People in Copilot Chat",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/people-directory",
@@ -17138,6 +17258,30 @@
       "createDate": "2026-07-13",
       "updateDate": "2026-07-13",
       "version": "1.24.0-beta.2",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-spfx-copilot-components-people-network",
+      "title": "People Network",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/people-network",
+      "description": "A world map of the colleagues you work with, with local time, People Skills, and a skill filter, as a page web part or inline in Microsoft 365 Copilot chat.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/people-network/assets/people-network-world.png",
+      "authors": [
+        {
+          "name": "Anand Vijayaragavan",
+          "pictureUrl": "https://github.com/anandragav.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Microsoft Copilot"
+      ],
+      "createDate": "2026-12-05",
+      "updateDate": "2026-12-18",
+      "version": "1.24.1",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
