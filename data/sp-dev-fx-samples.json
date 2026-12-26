@@ -16967,8 +16967,8 @@
         "Microsoft Copilot"
       ],
       "createDate": "2026-09-24",
-      "updateDate": "2026-09-30",
-      "version": "1.24.1",
+      "updateDate": "2026-12-20",
+      "version": "1.24.2",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
@@ -17027,7 +17027,7 @@
       "title": "M365 Service Health - Live Microsoft 365 Service Health in Copilot Chat",
       "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/m365-service-health",
       "description": "An SPFx Copilot Component that displays live Microsoft 365 service health in Copilot chat, with interactive inline and full-screen views powered by Microsoft Graph.",
-      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/m365-service-health/assets/full%20page%20view.png",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/m365-service-health/assets/copilot_component_rendering.png",
       "authors": [
         {
           "name": "Harminder Singh",
@@ -17039,8 +17039,8 @@
         "Microsoft Copilot"
       ],
       "createDate": "2026-07-31",
-      "updateDate": "2026-11-14",
-      "version": "1.24.1",
+      "updateDate": "2026-12-19",
+      "version": "1.24.2",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
@@ -17647,6 +17647,30 @@
       "createDate": "2026-10-16",
       "updateDate": "2026-10-19",
       "version": "1.24.0-rc.0",
+      "componentType": "copilotComponent",
+      "extensionType": null,
+      "sampleGallery": "spfx-copilot-components",
+      "sampleType": "samples"
+    },
+    {
+      "name": "pnp-sp-dev-spfx-copilot-components-volunteering-charity-hours",
+      "title": "GiveTime — Volunteering & Charity Hours Copilot App",
+      "url": "https://github.com/pnp/spfx-copilot-components/tree/main/samples/volunteering-charity-hours",
+      "description": "A SharePoint Copilot App (SPFx 1.24.2 Copilot Components) for finding volunteering opportunities, signing up or joining waitlists with review and receipt, and logging hours with verified, pending and allowance impact — all with fictional demo data.",
+      "image": "https://github.com/pnp/spfx-copilot-components/raw/main/samples/volunteering-charity-hours/assets/screenshot-inline-discovery.png",
+      "authors": [
+        {
+          "name": "Anoop Tatti",
+          "pictureUrl": "https://github.com/anoopt.png"
+        }
+      ],
+      "tags": [
+        "SharePoint",
+        "Copilot"
+      ],
+      "createDate": "2026-12-18",
+      "updateDate": "2026-12-22",
+      "version": "1.24.2",
       "componentType": "copilotComponent",
       "extensionType": null,
       "sampleGallery": "spfx-copilot-components",
